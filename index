@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#121212;
+color:white;
+min-height:100vh;
+}
+
+header{
+background:#1f1f1f;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+color:#00e676;
+}
+
+.menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+padding:20px;
+}
+
+.menu button{
+padding:12px 18px;
+border:none;
+border-radius:10px;
+background:#00c853;
+color:white;
+cursor:pointer;
+font-weight:bold;
+}
+
+.menu button:hover{
+background:#00e676;
+}
+
+.game{
+display:none;
+padding:20px;
+}
+
+.game.active{
+display:block;
+}
+
+.card{
+max-width:600px;
+margin:auto;
+background:#222;
+padding:20px;
+border-radius:15px;
+}
+
+.score{
+font-size:22px;
+margin-top:10px;
+}
+
+.highscore{
+color:gold;
+margin-top:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🎮 Game Hub</h1>
+</header>
+
+<div class="menu">
+
+<button onclick="showGame('colorrush')">
+Color Rush
+</button>
+
+<button onclick="showGame('coincollector')">
+Coin Collector
+</button>
+
+<button onclick="showGame('memorymatch')">
+Memory Match
+</button>
+
+<button onclick="showGame('game2048')">
+2048
+</button>
+
+<button onclick="showGame('towerstack')">
+Tower Stack
+</button>
+
+</div>
+
+<!-- Color Rush -->
+
+<div id="colorrush" class="game active">
+
+<div class="card">
+
+<h2>Color Rush</h2>
+
+<p>Game Loading...</p>
+
+</div>
+
+</div>
+
+<!-- Coin Collector -->
+
+<div id="coincollector" class="game">
+
+<div class="card">
+
+<h2>Coin Collector</h2>
+
+<p>Game Loading...</p>
+
+</div>
+
+</div>
+
+<!-- Memory Match -->
+
+<div id="memorymatch" class="game">
+
+<div class="card">
+
+<h2>Memory Match</h2>
+
+<p>Game Loading...</p>
+
+</div>
+
+</div>
+
+<!-- 2048 -->
+
+<div id="game2048" class="game">
+
+<div class="card">
+
+<h2>2048</h2>
+
+<p>Game Loading...</p>
+
+</div>
+
+</div>
+
+<!-- Tower Stack -->
+
+<div id="towerstack" class="game">
+
+<div class="card">
+
+<h2>Tower Stack</h2>
+
+<p>Game Loading...</p>
+
+</div>
+
+</div>
+
+<script>
+
+function showGame(id){
+
+document
+.querySelectorAll('.game')
+.forEach(game=>{
+
+game.classList.remove('active');
+
+});
+
+document
+.getElementById(id)
+.classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
